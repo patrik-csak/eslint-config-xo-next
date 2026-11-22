@@ -102,14 +102,14 @@ Below is a comparison of the plugins and enabled rule counts between `eslint-con
 | **React** | `eslint-plugin-react` (unmaintained) | 22 | **`@eslint-react/eslint-plugin`** | **69** |
 | **Hooks** | `react-hooks` | 16 | `react-hooks` | **17** |
 | **Accessibility** | `jsx-a11y` (unmaintained) | 6 | **`jsx-a11y-x`** | **28** |
-| **TypeScript** | `@typescript-eslint` | 20 | `@typescript-eslint` | **94** |
+| **TypeScript** | `@typescript-eslint` | 20 | `@typescript-eslint` | **101** |
 | **Import** | `eslint-plugin-import` (unmaintained) | 1 | **`eslint-plugin-import-x`** | **23** |
-| **Totals** | | 87 | | **253** |
+| **Totals** | | 87 | | **260** |
 
 <details>
 <summary>Comparison package versions</summary>
 
 - eslint-config-next: 16.4.3
-- eslint-config-xo-react: 0.32.0
-- eslint-config-xo: 7.0.0
+- eslint-config-xo-react: 0.34.0
+- eslint-config-xo: 8.0.0
 </details>

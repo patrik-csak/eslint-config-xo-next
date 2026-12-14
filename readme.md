@@ -69,7 +69,7 @@ Default: `'core-web-vitals'`
 Which of the Next.js ESLint configurations to use. See the [Next.js ESLint Plugin documentation](https://nextjs.org/docs/app/api-reference/config/eslint) for more information.
 
 ```js
-eslintXoNext({config: 'recommended'})
+eslintConfigXoNext({config: 'recommended'})
 ```
 
 #### tailwind
@@ -79,7 +79,7 @@ Type: `3 | 4`
 Enable support for Tailwind CSS v3 or v4 syntax
 
 ```js
-eslintXoNext({tailwind: 4})
+eslintConfigXoNext({tailwind: 4})
 ```
 
 #### rootDir
@@ -89,7 +89,7 @@ Type: `string | string[]`
 Where to find your Next.js application if Next.js isn’t installed in your root directory. See the [Next.js ESLint Plugin documentation](https://nextjs.org/docs/app/api-reference/config/eslint#specifying-a-root-directory-within-a-monorepo) for more information.
 
 ```js
-eslintXoNext({rootDir: 'packages/my-app/'})
+eslintConfigXoNext({rootDir: 'packages/my-app/'})
 ```
 
 ## Comparison
